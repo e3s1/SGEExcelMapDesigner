@@ -7,7 +7,7 @@ A map designer using Excel for the simpleGameEngine in MATLAB
 > The provided Excel file `MapDesigner.xlsx` is already set up to use the retro_pack spritesheet. \
 > It contains 4 example maps whose widths and heights can be changed using the Settings sheet in the bottom left.
 
-To use the map designer, copy the MATLAB code below and paste it into your main MATLAB file. [Download MapDesigner.xlsx](https://raw.githubusercontent.com/e3s1/SGEExcelMapDesigner/main/MapDesigner.xlsx) and save it to the same folder as your MATLAB file. Make sure `retro_pack.png` is in this folder, too.
+To use the map designer, copy the MATLAB code below and paste it into your main MATLAB file. [Download MapDesigner.xlsx](https://raw.githubusercontent.com/e3s1/SGEExcelMapDesigner/main/MapDesigner.xlsx) and save it to the same folder as your MATLAB file. Make sure `simpleGameEngine.m` and `retro_pack.png` are in this folder, too.
 
 
 ## MATLAB Code
@@ -30,7 +30,7 @@ To use the map designer, copy the MATLAB code below and paste it into your main 
   end
 ```
 
-## Advanced Setup
+## Advanced Setup (custom spritesheet)
 <details>
   <summary>Click to expand...</summary>
   
@@ -47,7 +47,7 @@ To use the map designer, copy the MATLAB code below and paste it into your main 
   5. Click on cell B1. Click Insert > Pictures > Place in Cell > Insert from This Device and select every sprite PNG in the folder you extracted earlier using `CTRL`+`A`. Then, click Insert. This may take a while depending on how large the spritesheet was.
   <img width="467" height="356" alt="explorer popup" src="https://github.com/user-attachments/assets/fa1dc1cd-9cae-4df1-922c-48e4738e512c" />
 
-  6. Make sure `MapDesigner.xlsx`, your spritesheet PNG, and your main MATLAB file are all in the same folder, next to each other.
+  6. Make sure `MapDesigner.xlsx`, your spritesheet PNG, `simpleGameEngine.m`, and your main MATLAB file are all in the same folder, next to each other.
 
 </details>
 
