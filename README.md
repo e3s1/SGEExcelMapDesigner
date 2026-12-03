@@ -30,6 +30,23 @@ To use the map designer, copy the MATLAB code below and paste it into your main 
   end
 ```
 
+## Adding a New Map
+<details>
+  <summary>Click to expand...</summary>
+
+  1. Right click any of the MapX worksheets at the bottom of the spreadsheet. Select `Move or Copy`.
+  <img width="251" height="356" alt="move or copy" src="https://github.com/user-attachments/assets/ecde1854-cb1d-4aef-888c-02c9a52584db" />
+  
+  2. Click `Sprites` in the `Before Sheet` selection, and check `Create a copy`. Then, click OK.
+  <img width="274" height="356" alt="image" src="https://github.com/user-attachments/assets/fa92f30f-d9c7-4081-9ec8-25960e712375" />
+  
+  3. Right click the new, copied worksheet, select `Rename`, and change it to `MapY`, where Y is the largest map number plus 1.
+
+  
+
+     
+</details>
+
 ## Advanced Setup (custom spritesheet)
 <details>
   <summary>Click to expand...</summary>
