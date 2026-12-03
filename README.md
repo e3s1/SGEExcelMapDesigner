@@ -36,7 +36,7 @@ To use the map designer, copy the MATLAB code below and paste it into your main 
   
   **If you're using `retro_pack.png` as your spritesheet, just download `MapDesigner.xlsx` and skip this section - it is already set up inside the spreadsheet.**
   
-  1. Go to https://ezgif.com/sprite-cutter and upload your spritesheet PNG file. If you're using `retro_pack.png`, scroll down and use the settings below:
+  1. Go to https://ezgif.com/sprite-cutter and upload your spritesheet PNG file. Example settings for `retro_pack.png` are below:
   <img width="800" height="356" alt="sprite-cutter settings" src="https://github.com/user-attachments/assets/74361594-9a15-4fb1-84ac-ce51cb103c57" />
   
   2. Press `Cut!`, then `Download frames as ZIP`. Extract this zip file to a folder.
