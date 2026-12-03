@@ -12,6 +12,7 @@ To use the map designer, copy the MATLAB code below and paste it into your main 
 
 ## MATLAB Code
 ```matlab
+  % reads the game map directly from the spreadsheet file
   function map = changeMap(newMapIndex)
     mapSettings = readmatrix("MapDesigner.xlsx", Sheet="Settings");
     mapWidth = mapSettings(1, 2); % Cell B1
